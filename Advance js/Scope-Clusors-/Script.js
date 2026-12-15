@@ -1,4 +1,4 @@
-// JavaScript Scope, Lexical Scope, Closures, aur Execution Context
+// JavaScript Scope, Lexical Scope, Closures, Execution Context, Hoisting, and Block Scope
 
 
 // ****************** 1. Functional Scope ******************
@@ -14,17 +14,19 @@
 
 // console.log(functionScopedValue); // Error: variable is out of scope.
 
+// scope level and mini hoisting ka example 
+
 // addone(5)
 // console.log(addone(5));
-function addone(num) {
-  return num + 1;
-}
+// function addone(num) {
+//   return num + 1;
+// }
 
 // ya dosara type ka function ha jes ka name nahi hai.
 // addtwo(5)
-const addtwo = function(num) {
-  return num + 2;
-}
+// const addtwo = function(num) {
+//   return num + 2;
+// }
 
 
 
