@@ -3,11 +3,13 @@ const user = {
     price: "$100",
 
     welcomeMessage: function () {
-        console.log( `${this.username} , Welcome ${this.price}` );
+        console.log(`${this.username} , Welcome ${this.price}`);
+        console.log(this);      
     }
 }
 
-user.welcomeMessage(); 
-user.username = "abdullah";
-user.welcomeMessage(); 
- 
+console.log(this);
+
+// user.welcomeMessage(); 
+// user.username = "abdullah";
+// user.welcomeMessage();
