@@ -52,7 +52,7 @@ const user = {
 // const addNum = (num1, num2) => {
 //     return num1 + num2;
 // }
-// console.log(addNum(1, 4));
+// console.log(addNum(1, 4)); 
 
 // Concise or implicit return: when the function has only one expression,
 // omit the curly braces and `return` keyword.
