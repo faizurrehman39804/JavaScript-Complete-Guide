@@ -17,7 +17,7 @@
 // let c = "hooo";
 // console.log(c);
 
-//3️⃣const `
+//3️⃣const 
 // const d = "hooo";
 //  d = "hooo";
 // const d = "hooo";
@@ -202,13 +202,13 @@
 //   alert("sorry for that!");
 // }
 
-var name = "fiaz ur rehman";
+// var name = "fiaz ur rehman";
 
-if (name === "fiaz ur rehman") {
-  alert("Welcome, faiz ur rehman!");
-} else {
-  alert("Welcome, guest!");
-}
+// if (name === "fiaz ur rehman") {
+//   alert("Welcome, faiz ur rehman!");
+// } else {
+//   alert("Welcome, guest!");
+// }
 
 // function fullname(firstname="Faiz", lastname ="Ur Rehman") {
 //     var a = firstname + " " + lastname;
@@ -279,7 +279,7 @@ if (name === "fiaz ur rehman") {
 
 // console.log(result); // [2, 4, 6]
 
-// ************************ Return value************************
+// ************************ Return value********************
 // function sum(x , y) {
 //   return x + y;
 // }
@@ -301,7 +301,7 @@ if (name === "fiaz ur rehman") {
 //   console.log(dtal);====> input event ka data deta ha
 
 // });
-//Template Literal************************************************************************
+//Template Literal******************************************
 // let val = ` ${5 + 10}`;
 // let val2 = 3 + 2;
 
@@ -485,12 +485,12 @@ if (name === "fiaz ur rehman") {
 // })
 
 
-let input = document.querySelector("input");
+// let input = document.querySelector("input");
 
-input.addEventListener("input", function (dets) {
-  console.log(dets);
+// input.addEventListener("input", function (dets) {
+//   console.log(dets);
   
-})
+// })
 
 // let input = document.querySelector("input");
 
